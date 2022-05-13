@@ -8,10 +8,10 @@ For my project, I will be making a money vault/locker for kids. The kid will be 
 
 ### Parts and features
 - An LCD screen - To act as a menu and see the code that is being typed
-- Buttons to type in a passcode
+- Buttons - To type in a passcode
 - A servo motor - Sits on the inside to act as the locking mechanism for the door
 - A tilt sensor - To detect motion if someone picks up the vault
-- LEDs and a buzzer - An alarm if too many wrong guesses are entered or if the vault is moved
+- A buzzer - An alarm if too many wrong guesses are entered or if the vault is moved
 
-### Delivery
-The deliverable for this project is a prototype vault where a user can set a passcode, lock and unlock the vault, and have the alarm system described above.
+### 3D Printing
+The STL files in the repository can be used to print the vault that I used. Some touch-ups needed to be done to improve fit after printing. I then attached the servo on top so the horn aligns with the slot in the door and I attached the tilt switch to the safe as well.
